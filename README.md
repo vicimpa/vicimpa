@@ -66,6 +66,7 @@
 
 ## ✨ Эксперименты
 
+- **[city-labs](https://github.com/vicimpa/city-labs)** — редактор игрового города: дороги, рельеф, здания, MCP для ИИ-агентов (ранняя стадия) · [открыть ↗](https://vicimpa.github.io/city-labs/)
 - **[webgl-logo-particle](https://github.com/vicimpa/webgl-logo-particle)** — система частиц с расчётом на GPU · [смотреть ↗](https://vicimpa.github.io/webgl-logo-particle/)
 - **[line-clock](https://github.com/vicimpa/line-clock)** — часы из линий · [смотреть ↗](https://vicimpa.github.io/line-clock/)
 - **[calc-processing](https://github.com/vicimpa/calc-processing)** — свой язык для математики и экспериментов
