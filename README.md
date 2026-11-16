@@ -36,6 +36,11 @@
 
 ## 🌟 Проекты
 
+<a href="https://github.com/vicimpa/yummywatch/releases/latest"><img src="assets/yummywatch.jpg" width="100%" alt="YummyWatch — плеер аниме для macOS, Windows и Linux с Discord Rich Presence"></a>
+<p align="center"><a href="https://github.com/vicimpa/yummywatch/releases/latest"><b>↓ Скачать YummyWatch</b></a> &nbsp;·&nbsp; <a href="https://github.com/vicimpa/yummywatch">Код на GitHub</a> &nbsp;·&nbsp; <a href="https://vicimpa.github.io/projects/yummywatch/">О проекте</a></p>
+
+<br>
+
 <a href="https://openbomber.ru/"><img src="assets/openbomber.jpg" width="100%" alt="OpenBomber"></a>
 <p align="center"><a href="https://openbomber.ru/"><b>▶ Играть</b></a> &nbsp;·&nbsp; <a href="https://github.com/vicimpa/openbomber">Код на GitHub</a></p>
 
