@@ -82,10 +82,10 @@ Cross-platform anime player with a dedicated interface and Discord Rich Presence
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vicimpa.github.io/new-tetris/"><img width="100%" src="assets/project-cards/new-tetris.svg" alt="New Tetris"></a><br>
+<a href="https://vicimpa.github.io/new-tetris/"><img width="100%" src="assets/project-cards/new-tetris.svg" alt="New Tetris gameplay during a four-line Perfect Clear"></a><br>
 <b><a href="https://github.com/vicimpa/new-tetris">New Tetris</a></b><br>
-Classic Tetris reimagined with reactive game state, particle effects and sound.<br><br>
-<sub>TypeScript · Canvas 2D · Games</sub><br><br>
+Marathon, 40-line Sprint and Zen with replays, touch and gamepad controls, and offline play.<br><br>
+<sub>React · Canvas 2D · Web Audio</sub><br><br>
 <a href="https://vicimpa.github.io/new-tetris/"><b>Play online ↗</b></a> · <a href="https://github.com/vicimpa/new-tetris">Source</a>
 </td>
 <td width="50%" valign="top">

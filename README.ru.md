@@ -82,10 +82,10 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vicimpa.github.io/new-tetris/"><img width="100%" src="assets/project-cards/new-tetris.svg" alt="New Tetris"></a><br>
+<a href="https://vicimpa.github.io/new-tetris/"><img width="100%" src="assets/project-cards/new-tetris.svg" alt="New Tetris во время очистки четырёх линий и всего поля"></a><br>
 <b><a href="https://github.com/vicimpa/new-tetris">New Tetris</a></b><br>
-Классический тетрис с реактивным игровым состоянием, частицами и звуковыми эффектами.<br><br>
-<sub>TypeScript · Canvas 2D · Игры</sub><br><br>
+Marathon, спринт на 40 линий и Zen. Есть реплеи, тач-управление, геймпады и офлайн-режим.<br><br>
+<sub>React · Canvas 2D · Web Audio</sub><br><br>
 <a href="https://vicimpa.github.io/new-tetris/"><b>Играть ↗</b></a> · <a href="https://github.com/vicimpa/new-tetris">Исходники</a>
 </td>
 <td width="50%" valign="top">
