@@ -98,7 +98,6 @@
 </tr>
 </table>
 
-<sub>WebAudioNodes вырос из моего первого эксперимента — <a href="https://github.com/vicimpa/node-editor">Node Editor</a>.</sub>
 
 ## Библиотеки для моих проектов
 
@@ -149,9 +148,9 @@
 </tr>
 </table>
 
-## Песочница
+## Избранные эксперименты
 
-Не всё должно становиться продуктом. Иногда самое интересное — просто проверить, работает ли идея.
+Небольшие проекты, в которых я исследую графику, языки программирования и интерактивные системы.
 
 <table>
 <tr>
@@ -170,86 +169,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<b><a href="https://github.com/vicimpa/graph-calc">Graph Calc</a></b><br>
-Эксперименты с вычислениями на графах.<br><br>
-<sub>TypeScript · Эксперимент</sub><br><br>
-<a href="https://vicimpa.github.io/graph-calc/"><b>Демо ↗</b></a> · <a href="https://github.com/vicimpa/graph-calc">Исходники</a>
-</td>
-<td width="50%" valign="top">
 <b><a href="https://github.com/vicimpa/line-clock">Line Clock</a></b><br>
 Необычные часы, нарисованные линиями.<br><br>
 <sub>TypeScript · Эксперимент</sub><br><br>
 <a href="https://vicimpa.github.io/line-clock/"><b>Демо ↗</b></a> · <a href="https://github.com/vicimpa/line-clock">Исходники</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <b><a href="https://github.com/vicimpa/tic-tac-toe-stream">Tic-tac-toe Stream</a></b><br>
 Игра для OBS, управляемая чатом.<br><br>
 <sub>TypeScript · Эксперимент</sub><br><br>
 <a href="https://github.com/vicimpa/tic-tac-toe-stream">Исходники</a>
-</td>
-<td width="50%" valign="top">
-<b><a href="https://github.com/vicimpa/data-viewer">Data Viewer</a></b><br>
-Компактный просмотрщик данных на Preact.<br><br>
-<sub>TypeScript · Эксперимент</sub><br><br>
-<a href="https://vicimpa.github.io/data-viewer/"><b>Демо ↗</b></a> · <a href="https://github.com/vicimpa/data-viewer">Исходники</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<b><a href="https://github.com/vicimpa/webaudio-playground">WebAudio Playground</a></b><br>
-Эксперименты с обработкой и синтезом звука в браузере.<br><br>
-<sub>TypeScript · Эксперимент</sub><br><br>
-<a href="https://github.com/vicimpa/webaudio-playground">Исходники</a>
-</td>
-<td width="50%" valign="top">
-<b><a href="https://github.com/vicimpa/pixel-tile-editor">Pixel Tile Editor</a></b><br>
-Ранний редактор пиксельных тайлов для моих игр.<br><br>
-<sub>TypeScript · Эксперимент</sub><br><br>
-<a href="https://github.com/vicimpa/pixel-tile-editor">Исходники</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<b><a href="https://github.com/vicimpa/react-signals-cart">React Signals Cart</a></b><br>
-Эксперименты с состоянием приложения на сигналах.<br><br>
-<sub>TypeScript · Эксперимент</sub><br><br>
-<a href="https://vicimpa.github.io/react-signals-cart/"><b>Демо ↗</b></a> · <a href="https://github.com/vicimpa/react-signals-cart">Исходники</a>
-</td>
-<td width="50%" valign="top">
-<b><a href="https://github.com/vicimpa/minesweeper">Minesweeper</a></b><br>
-Классический сапёр на React и TypeScript.<br><br>
-<sub>TypeScript · Эксперимент</sub><br><br>
-<a href="https://github.com/vicimpa/minesweeper">Исходники</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<b><a href="https://github.com/vicimpa/jumper">Jumper</a></b><br>
-Небольшой браузерный платформер.<br><br>
-<sub>TypeScript · Эксперимент</sub><br><br>
-<a href="https://vicimpa.github.io/jumper/"><b>Демо ↗</b></a> · <a href="https://github.com/vicimpa/jumper">Исходники</a>
-</td>
-<td width="50%" valign="top">
-<b><a href="https://github.com/vicimpa/2048-game">2048</a></b><br>
-Моя реализация головоломки с плитками.<br><br>
-<sub>TypeScript · Эксперимент</sub><br><br>
-<a href="https://vicimpa.github.io/2048-game/"><b>Демо ↗</b></a> · <a href="https://github.com/vicimpa/2048-game">Исходники</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<b><a href="https://github.com/vicimpa/simple-snake">Simple Snake</a></b><br>
-Классическая змейка в браузере.<br><br>
-<sub>TypeScript · Эксперимент</sub><br><br>
-<a href="https://vicimpa.github.io/simple-snake/"><b>Демо ↗</b></a> · <a href="https://github.com/vicimpa/simple-snake">Исходники</a>
-</td>
-<td width="50%" valign="top">
-<b><a href="https://github.com/vicimpa/random-number">Guess the Number</a></b><br>
-Игра «Угадай число» на поле 10×10.<br><br>
-<sub>TypeScript · Эксперимент</sub><br><br>
-<a href="https://vicimpa.github.io/random-number/"><b>Демо ↗</b></a> · <a href="https://github.com/vicimpa/random-number">Исходники</a>
 </td>
 </tr>
 </table>
