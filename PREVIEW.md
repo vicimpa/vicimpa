@@ -38,11 +38,9 @@ Software engineer, open-source creator and a curious human being. I've been prog
 
 <!-- ARCADE_START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/pacman-contribution-graph/70945878b1118303b37b88060fc7145e1a57d7b1/assets/demo/bomberman-dark.svg">
-  <img width="100%" alt="Bomberman contribution graph demo" src="https://raw.githubusercontent.com/abozanona/pacman-contribution-graph/70945878b1118303b37b88060fc7145e1a57d7b1/assets/demo/bomberman.svg">
+<source media="(prefers-color-scheme: dark)" srcset="assets/widget-preview/bomberman-contribution-graph-dark.svg">
+<img width="100%" alt="Bomberman animation based on vicimpa contributions" src="assets/widget-preview/bomberman-contribution-graph.svg">
 </picture>
-
-<sub>Upstream demo until the preview workflow generates the graph using vicimpa's contributions. [Open original demo](https://github.com/abozanona/pacman-contribution-graph#bomberman-preview).</sub>
 <!-- ARCADE_END -->
 
 [Back to my profile](README.md)
