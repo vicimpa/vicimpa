@@ -1,0 +1,61 @@
+name: Refresh profile activity
+on:
+  schedule:
+    - cron: '41 5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-activity.yml'
+      - 'scripts/profile-activity.py'
+permissions:
+  contents: read
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.repository == 'vicimpa/vicimpa' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Generate Bomberman from public contributions
+        uses: abozanona/pacman-contribution-graph@70945878b1118303b37b88060fc7145e1a57d7b1
+        with:
+          github_user_name: vicimpa
+          games: bomberman
+      - uses: actions/upload-artifact@v4
+        with:
+          name: contribution-graphs
+          path: |
+            dist/bomberman-contribution-graph.svg
+            dist/bomberman-contribution-graph-dark.svg
+          if-no-files-found: error
+          retention-days: 1
+  publish:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: contribution-graphs
+          path: dist
+      - name: Validate and regenerate local profile assets
+        run: python3 scripts/profile-activity.py
+      - name: Commit only the approved profile files
+        run: |
+          git add README.md README.ru.md assets/profile/activity-dark.svg assets/profile/activity-light.svg assets/profile/bomberman-contribution-graph.svg assets/profile/bomberman-contribution-graph-dark.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh profile contribution graphics"
+          git push origin HEAD:main
