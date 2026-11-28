@@ -95,7 +95,7 @@ Not everything needs to become a product. Sometimes I just want to see if an ide
 
 ## Let's talk
 
-I'm always interested in interesting engineering problems, creative projects and meeting people who enjoy making things.
+I'm open to challenging engineering problems, creative projects and meeting people who enjoy making things.
 
 If you find something useful here, try it, experiment with it, open an issue or just say hi.
 
