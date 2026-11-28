@@ -1,0 +1,72 @@
+name: Generate widget preview
+on:
+  push:
+    branches: [profile/widgets-preview]
+    paths: ['.github/workflows/widget-preview.yml']
+permissions:
+  contents: write
+concurrency:
+  group: widget-preview
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.repository == 'vicimpa/vicimpa' && github.ref == 'refs/heads/profile/widgets-preview'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate original Summary Cards
+        id: summary
+        continue-on-error: true
+        uses: vn7n24fzkq/github-profile-summary-cards@a83c680336e7701aa6bb43c3928b4d3e21169e96
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        with:
+          USERNAME: vicimpa
+          BRANCH_NAME: profile/widgets-preview
+          AUTO_PUSH: false
+          THEME: github_dark
+          ANIMATION: load
+      - name: Generate original arcade animation
+        id: arcade
+        continue-on-error: true
+        uses: abozanona/pacman-contribution-graph@70945878b1118303b37b88060fc7145e1a57d7b1
+        with:
+          github_user_name: vicimpa
+          games: bomberman
+      - name: Publish successful outputs only to preview branch
+        env:
+          SUMMARY_OK: ${{ steps.summary.outcome == 'success' }}
+          ARCADE_OK: ${{ steps.arcade.outcome == 'success' }}
+        run: |
+          python3 - <<'PY'
+          import os, re, shutil
+          from pathlib import Path
+          md = Path('PREVIEW.md')
+          text = md.read_text()
+          target = Path('assets/widget-preview')
+          def valid_svg(p):
+              if not p.is_file(): return False
+              data = p.read_text(errors='replace')
+              return '<svg' in data and '</svg>' in data
+          names = ['0-profile-details.svg','3-stats.svg','2-most-commit-language.svg']
+          sources = [Path('profile-summary-card-output/github_dark') / n for n in names]
+          if os.environ.get('SUMMARY_OK') == 'true' and all(valid_svg(p) for p in sources):
+              for p in sources:
+                  shutil.copyfile(p, target / ('live-' + p.name))
+              block = '<div align="center">\n<img width="100%" alt="Profile details" src="assets/widget-preview/live-0-profile-details.svg">\n<br>\n<img width="49%" alt="Statistics" src="assets/widget-preview/live-3-stats.svg">\n<img width="49%" alt="Languages" src="assets/widget-preview/live-2-most-commit-language.svg">\n</div>'
+              text = re.sub(r'<!-- SUMMARY_START -->.*?<!-- SUMMARY_END -->', lambda _: '<!-- SUMMARY_START -->\n'+block+'\n<!-- SUMMARY_END -->', text, flags=re.S)
+          light = Path('dist/bomberman-contribution-graph.svg')
+          dark = Path('dist/bomberman-contribution-graph-dark.svg')
+          if os.environ.get('ARCADE_OK') == 'true' and valid_svg(light) and valid_svg(dark):
+              for p in [light,dark]: shutil.copyfile(p, target / p.name)
+              block = '<picture>\n<source media="(prefers-color-scheme: dark)" srcset="assets/widget-preview/bomberman-contribution-graph-dark.svg">\n<img width="100%" alt="Bomberman animation based on vicimpa contributions" src="assets/widget-preview/bomberman-contribution-graph.svg">\n</picture>'
+              text = re.sub(r'<!-- ARCADE_START -->.*?<!-- ARCADE_END -->', lambda _: '<!-- ARCADE_START -->\n'+block+'\n<!-- ARCADE_END -->', text, flags=re.S)
+          md.write_text(text)
+          PY
+          git add PREVIEW.md assets/widget-preview
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "preview: refresh generated widget images"
+          git push origin HEAD:refs/heads/profile/widgets-preview
