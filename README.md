@@ -1,85 +1,102 @@
-<h1 align="center">Привет, я Роман 👋</h1>
+# Hey, I'm Roman 👋
 
-<p align="center">
-  Fullstack-разработчик на TypeScript. Делаю браузерные игры с мультиплеером,<br>
-  редакторы и инструменты для веба — от сетевого кода и физики до WebGL, WebAudio и пиксель-арта.
-</p>
+[Русская версия](README.ru.md) · [My website](https://vicimpa.github.io/)
 
-<p align="center">
-  <a href="https://boosty.to/vic_dev"><img src="https://img.shields.io/badge/Boosty-поддержать-f15f2c?style=for-the-badge&logo=boosty&logoColor=white" alt="Boosty"></a>
-  <a href="https://www.npmjs.com/search?q=%40vicimpa"><img src="https://img.shields.io/badge/npm-@vicimpa-cb3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm"></a>
-  <img src="https://img.shields.io/badge/Discord-@vic__dev-5865f2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: @vic_dev">
-  <a href="https://t.me/vic_dev"><img src="https://img.shields.io/badge/Telegram-@vic__dev-26a5e4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram: @vic_dev"></a>
-</p>
+I'm a software engineer who likes building things that are fun to use and interesting to take apart.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,bun,nodejs,react,svelte,vite,mongodb,redis,cpp" alt="TypeScript, Bun, Node.js, React, Svelte, Vite, MongoDB, Redis, C++">
-</p>
+I've been programming for over 13 years. Somewhere along the way, writing applications turned into making multiplayer games, graphics editors, synthesizers, developer tools and experimenting with programming languages.
 
-## 👨‍💻 Обо мне
+My main stack is TypeScript, but I enjoy going deeper: real-time networking, graphics, audio, procedural generation, Rust and the internals of the tools we use every day.
 
-Люблю делать то, что работает прямо в браузере и без установки: игры с сетевым мультиплеером, редакторы
-со своими форматами и расширениями, графику и звук, которые рождаются из кода, а не из ассетов.
+**If something doesn't exist yet, that's a good reason to build it.**
 
-- 🌐 **Fullstack на TypeScript.** Сервер на Node.js и Bun, реалтайм через WebSocket и Colyseus, данные в MongoDB и Redis;
-  клиент на React, Preact и Svelte, рендер на Canvas, WebGL и PixiJS, звук на WebAudio.
-- 🎮 **Игры.** Довожу их до живых онлайн-проектов: [OpenBomber](https://openbomber.ru/) с ботами и комнатами,
-  [Kharos](https://vicimpa.github.io/kharos/) — RTS на Rust, где карта, графика и звук генерируются процедурно.
-- 🛠 **Инструменты.** Редактор пиксель-арта [Pixprite](https://vicimpa.github.io/pixprite/) с импортом .aseprite и
-  системой расширений, визуальный конструктор звука [WebAudioNodes](https://vicimpa.github.io/w-nodes/).
-- 📦 **Опенсорс.** Всё полезное выношу в npm-пакеты [`@vicimpa/*`](https://www.npmjs.com/search?q=%40vicimpa):
-  декораторы, сигналы, observers, математика, бинарная сериализация.
-- 📍 Москва · на GitHub с 2017 года · 180+ публичных репозиториев.
+[Telegram](https://t.me/vic_dev) · Discord: `@vic_dev` · [npm](https://www.npmjs.com/search?q=%40vicimpa) · [Support my work](https://boosty.to/vic_dev)
 
-> 💬 Открыт к интересным предложениям и совместным проектам — пишите в Discord или [Telegram](https://t.me/vic_dev): **@vic_dev**.
-> Если проекты нравятся, их можно поддержать на [Boosty](https://boosty.to/vic_dev).
+## Things I've built
 
-## 🌟 Проекты
+A few of my favorite projects. Most of them can be tried right in your browser.
 
-<a href="https://github.com/vicimpa/yummywatch/releases/latest"><img src="assets/yummywatch.jpg" width="100%" alt="YummyWatch — плеер аниме для macOS, Windows и Linux с Discord Rich Presence"></a>
-<p align="center"><a href="https://github.com/vicimpa/yummywatch/releases/latest"><b>↓ Скачать YummyWatch</b></a> &nbsp;·&nbsp; <a href="https://github.com/vicimpa/yummywatch">Код на GitHub</a> &nbsp;·&nbsp; <a href="https://vicimpa.github.io/projects/yummywatch/">О проекте</a></p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://openbomber.ru/"><img src="assets/openbomber.jpg" width="100%" alt="OpenBomber — multiplayer browser game"></a>
+<br><b>🎮 OpenBomber</b><br>
+A Bomberman-inspired online game with multiplayer rooms, bots and browser-based gameplay.
+<br><br>
+<a href="https://openbomber.ru/"><b>Play online ↗</b></a> · <a href="https://github.com/vicimpa/openbomber">Source</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://vicimpa.github.io/pixprite/"><img src="assets/pixprite.jpg" width="100%" alt="Pixprite — pixel art and animation editor"></a>
+<br><b>🎨 Pixprite</b><br>
+A pixel-art and animation editor with layers, tilemaps, Aseprite support and extensions.
+<br><br>
+<a href="https://vicimpa.github.io/pixprite/"><b>Try the editor ↗</b></a> · <a href="https://github.com/vicimpa/pixprite">Source</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vicimpa.github.io/kharos/"><img src="assets/kharos.jpg" width="100%" alt="Kharos — procedural real-time strategy"></a>
+<br><b>⚔️ Kharos</b><br>
+A real-time strategy game exploring procedural worlds, simulation, logistics and code-generated graphics and sound.
+<br><br>
+<a href="https://vicimpa.github.io/kharos/"><b>Try it ↗</b></a> · <a href="https://github.com/vicimpa/kharos">Source</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://vicimpa.github.io/w-nodes/"><img src="assets/w-nodes.jpg" width="100%" alt="WebAudioNodes — modular synthesizer"></a>
+<br><b>🎛️ WebAudioNodes</b><br>
+A modular synthesizer where you can build sounds from nodes, wires and your own reusable blocks.
+<br><br>
+<a href="https://vicimpa.github.io/w-nodes/"><b>Make some noise ↗</b></a> · <a href="https://github.com/vicimpa/w-nodes">Source</a>
+</td>
+</tr>
+</table>
 
-<br>
+### More things to explore
 
-<a href="https://openbomber.ru/"><img src="assets/openbomber.jpg" width="100%" alt="OpenBomber"></a>
-<p align="center"><a href="https://openbomber.ru/"><b>▶ Играть</b></a> &nbsp;·&nbsp; <a href="https://github.com/vicimpa/openbomber">Код на GitHub</a></p>
+| Project | What it does |
+| :--- | :--- |
+| [City Labs](https://github.com/vicimpa/city-labs) | A game-city editor with roads, terrain, buildings, glTF/GLB export and MCP integration. [Demo ↗](https://vicimpa.github.io/city-labs/) |
+| [@vicimpa/*](https://github.com/vicimpa/vicimpa-library) | My collection of reusable TypeScript packages: signals, observers, events, math and binary serialization. [npm ↗](https://www.npmjs.com/search?q=%40vicimpa) |
+| [YummyWatch](https://github.com/vicimpa/yummywatch) | A cross-platform anime player with Discord Rich Presence. [Download ↗](https://github.com/vicimpa/yummywatch/releases/latest) · [About ↗](https://vicimpa.github.io/projects/yummywatch/) |
 
-<br>
+## What I like working with
 
-<a href="https://vicimpa.github.io/kharos/"><img src="assets/kharos.jpg" width="100%" alt="Kharos"></a>
-<p align="center"><a href="https://vicimpa.github.io/kharos/"><b>▶ Играть</b></a> &nbsp;·&nbsp; <a href="https://github.com/vicimpa/kharos">Код на GitHub</a></p>
+- **Languages & runtimes:** TypeScript, Rust, C++, Bun, Node.js.
+- **Graphics & games:** WebGL, Canvas, PixiJS, procedural generation, real-time simulation.
+- **Audio:** Web Audio API, AudioWorklet, modular synthesis.
+- **Full-stack engineering:** React, Preact, Svelte, Vite, WebSocket, Colyseus, MongoDB, Redis.
 
-<br>
+I care more about understanding the problem than sticking to any particular stack.
 
-<a href="https://vicimpa.github.io/pixprite/"><img src="assets/pixprite.jpg" width="100%" alt="Pixprite"></a>
-<p align="center"><a href="https://vicimpa.github.io/pixprite/"><b>▶ Открыть</b></a> &nbsp;·&nbsp; <a href="https://github.com/vicimpa/pixprite">Код на GitHub</a></p>
+## The playground
 
-<br>
+Not everything needs to become a product. Sometimes I just want to see if an idea works.
 
-<a href="https://vicimpa.github.io/w-nodes/"><img src="assets/w-nodes.jpg" width="100%" alt="WebAudioNodes"></a>
-<p align="center"><a href="https://vicimpa.github.io/w-nodes/"><b>▶ Открыть</b></a> &nbsp;·&nbsp; <a href="https://github.com/vicimpa/w-nodes">Код на GitHub</a></p>
+<details>
+<summary><b>Games, small experiments and other rabbit holes</b></summary>
 
-## 🎮 Игры
+| Project | Explore |
+| :--- | :--- |
+| [new-tetris](https://github.com/vicimpa/new-tetris) | React + Canvas 2D Tetris · [Play](https://vicimpa.github.io/new-tetris/) |
+| [minesweeper](https://github.com/vicimpa/minesweeper) | Minesweeper in React |
+| [jumper](https://github.com/vicimpa/jumper) | Platformer · [Play](https://vicimpa.github.io/jumper/) |
+| [simple-snake](https://github.com/vicimpa/simple-snake) | Browser Snake · [Play](https://vicimpa.github.io/simple-snake/) |
+| [random-number](https://github.com/vicimpa/random-number) | Number guessing game · [Play](https://vicimpa.github.io/random-number/) |
+| [2048-game](https://github.com/vicimpa/2048-game) | 2048 · [Play](https://vicimpa.github.io/2048-game/) |
+| [tic-tac-toe-stream](https://github.com/vicimpa/tic-tac-toe-stream) | Chat-controlled Tic-tac-toe for OBS |
+| [webgl-logo-particle](https://github.com/vicimpa/webgl-logo-particle) | GPU particle experiment · [Demo](https://vicimpa.github.io/webgl-logo-particle/) |
+| [line-clock](https://github.com/vicimpa/line-clock) | A clock made of lines · [Demo](https://vicimpa.github.io/line-clock/) |
+| [calc-processing](https://github.com/vicimpa/calc-processing) | A little language for mathematical experiments |
+| [react-signals-cart](https://github.com/vicimpa/react-signals-cart) | React and signals experiment · [Demo](https://vicimpa.github.io/react-signals-cart/) |
 
-- **[new-tetris](https://github.com/vicimpa/new-tetris)** — тетрис на React и Canvas 2D · [играть ↗](https://vicimpa.github.io/new-tetris/)
-- **[minesweeper](https://github.com/vicimpa/minesweeper)** — сапёр на React
-- **[jumper](https://github.com/vicimpa/jumper)** — платформер-прыгалка · [играть ↗](https://vicimpa.github.io/jumper/)
-- **[simple-snake](https://github.com/vicimpa/simple-snake)** — змейка в браузере · [играть ↗](https://vicimpa.github.io/simple-snake/)
-- **[random-number](https://github.com/vicimpa/random-number)** — «Угадай число» на поле 10×10 · [играть ↗](https://vicimpa.github.io/random-number/)
-- **[2048-game](https://github.com/vicimpa/2048-game)** — 2048 · [играть ↗](https://vicimpa.github.io/2048-game/)
-- **[tic-tac-toe-stream](https://github.com/vicimpa/tic-tac-toe-stream)** — крестики-нолики для стрима в OBS, играет чат
+</details>
 
-## ✨ Эксперименты
+[Explore all repositories →](https://github.com/vicimpa?tab=repositories)
 
-- **[city-labs](https://github.com/vicimpa/city-labs)** — редактор игрового города: дороги, рельеф, здания, MCP для ИИ-агентов (ранняя стадия) · [открыть ↗](https://vicimpa.github.io/city-labs/)
-- **[webgl-logo-particle](https://github.com/vicimpa/webgl-logo-particle)** — система частиц с расчётом на GPU · [смотреть ↗](https://vicimpa.github.io/webgl-logo-particle/)
-- **[line-clock](https://github.com/vicimpa/line-clock)** — часы из линий · [смотреть ↗](https://vicimpa.github.io/line-clock/)
-- **[calc-processing](https://github.com/vicimpa/calc-processing)** — свой язык для математики и экспериментов
+## Let's talk
 
-## 📦 Библиотеки
+I'm open to challenging engineering problems, creative projects and meeting people who enjoy making things.
 
-- **[vicimpa-library](https://github.com/vicimpa/vicimpa-library)** — мои npm-пакеты [`@vicimpa/*`](https://www.npmjs.com/search?q=%40vicimpa): декораторы, сигналы, observers, glm, events и другое
-- **[react-signals-cart](https://github.com/vicimpa/react-signals-cart)** — корзина на React и сигналах · [смотреть ↗](https://vicimpa.github.io/react-signals-cart/)
+If you find something useful here, try it, experiment with it, open an issue or just say hi.
 
-<br>
-<p align="center"><sub>Остальное — в <a href="https://github.com/vicimpa?tab=repositories">репозиториях</a></sub></p>
+**[Telegram](https://t.me/vic_dev) · Discord: `@vic_dev` · [Website](https://vicimpa.github.io/)**
