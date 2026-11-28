@@ -98,7 +98,6 @@ My TypeScript monorepo for math, reactive systems, binary serialization and inpu
 </tr>
 </table>
 
-<sub>WebAudioNodes evolved from my <a href="https://github.com/vicimpa/node-editor">original Node Editor</a> experiment.</sub>
 
 ## Libraries I use in my own projects
 
@@ -149,9 +148,9 @@ Procedural noise generation.<br><br>
 </tr>
 </table>
 
-## The playground
+## Selected experiments
 
-Not everything needs to become a product. Sometimes the fun is just finding out whether an idea works.
+Smaller projects where I explore graphics, programming languages and interactive systems.
 
 <table>
 <tr>
@@ -170,86 +169,16 @@ A small language experiment for mathematical expressions.<br><br>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<b><a href="https://github.com/vicimpa/graph-calc">Graph Calc</a></b><br>
-Experiments with graph-based calculations.<br><br>
-<sub>TypeScript · Experiment</sub><br><br>
-<a href="https://vicimpa.github.io/graph-calc/"><b>Live demo ↗</b></a> · <a href="https://github.com/vicimpa/graph-calc">Source</a>
-</td>
-<td width="50%" valign="top">
 <b><a href="https://github.com/vicimpa/line-clock">Line Clock</a></b><br>
 A playful clock drawn with lines.<br><br>
 <sub>TypeScript · Experiment</sub><br><br>
 <a href="https://vicimpa.github.io/line-clock/"><b>Live demo ↗</b></a> · <a href="https://github.com/vicimpa/line-clock">Source</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <b><a href="https://github.com/vicimpa/tic-tac-toe-stream">Tic-tac-toe Stream</a></b><br>
 A chat-controlled game for OBS.<br><br>
 <sub>TypeScript · Experiment</sub><br><br>
 <a href="https://github.com/vicimpa/tic-tac-toe-stream">Source</a>
-</td>
-<td width="50%" valign="top">
-<b><a href="https://github.com/vicimpa/data-viewer">Data Viewer</a></b><br>
-A compact data viewer for Preact.<br><br>
-<sub>TypeScript · Experiment</sub><br><br>
-<a href="https://vicimpa.github.io/data-viewer/"><b>Live demo ↗</b></a> · <a href="https://github.com/vicimpa/data-viewer">Source</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<b><a href="https://github.com/vicimpa/webaudio-playground">WebAudio Playground</a></b><br>
-Exploring browser audio processing and synthesis.<br><br>
-<sub>TypeScript · Experiment</sub><br><br>
-<a href="https://github.com/vicimpa/webaudio-playground">Source</a>
-</td>
-<td width="50%" valign="top">
-<b><a href="https://github.com/vicimpa/pixel-tile-editor">Pixel Tile Editor</a></b><br>
-An early pixel tile drawing tool for my games.<br><br>
-<sub>TypeScript · Experiment</sub><br><br>
-<a href="https://github.com/vicimpa/pixel-tile-editor">Source</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<b><a href="https://github.com/vicimpa/react-signals-cart">React Signals Cart</a></b><br>
-Exploring signal-driven application state.<br><br>
-<sub>TypeScript · Experiment</sub><br><br>
-<a href="https://vicimpa.github.io/react-signals-cart/"><b>Live demo ↗</b></a> · <a href="https://github.com/vicimpa/react-signals-cart">Source</a>
-</td>
-<td width="50%" valign="top">
-<b><a href="https://github.com/vicimpa/minesweeper">Minesweeper</a></b><br>
-Classic Minesweeper in React and TypeScript.<br><br>
-<sub>TypeScript · Experiment</sub><br><br>
-<a href="https://github.com/vicimpa/minesweeper">Source</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<b><a href="https://github.com/vicimpa/jumper">Jumper</a></b><br>
-A little browser platformer.<br><br>
-<sub>TypeScript · Experiment</sub><br><br>
-<a href="https://vicimpa.github.io/jumper/"><b>Live demo ↗</b></a> · <a href="https://github.com/vicimpa/jumper">Source</a>
-</td>
-<td width="50%" valign="top">
-<b><a href="https://github.com/vicimpa/2048-game">2048</a></b><br>
-My take on the sliding-tile puzzle.<br><br>
-<sub>TypeScript · Experiment</sub><br><br>
-<a href="https://vicimpa.github.io/2048-game/"><b>Live demo ↗</b></a> · <a href="https://github.com/vicimpa/2048-game">Source</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<b><a href="https://github.com/vicimpa/simple-snake">Simple Snake</a></b><br>
-Classic Snake in the browser.<br><br>
-<sub>TypeScript · Experiment</sub><br><br>
-<a href="https://vicimpa.github.io/simple-snake/"><b>Live demo ↗</b></a> · <a href="https://github.com/vicimpa/simple-snake">Source</a>
-</td>
-<td width="50%" valign="top">
-<b><a href="https://github.com/vicimpa/random-number">Guess the Number</a></b><br>
-A number guessing game on a 10×10 board.<br><br>
-<sub>TypeScript · Experiment</sub><br><br>
-<a href="https://vicimpa.github.io/random-number/"><b>Live demo ↗</b></a> · <a href="https://github.com/vicimpa/random-number">Source</a>
 </td>
 </tr>
 </table>
