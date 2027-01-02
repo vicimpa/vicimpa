@@ -198,7 +198,7 @@ I'm open to interesting engineering challenges, creative collaborations and talk
   <img width="100%" alt="Active days per week over the past year, from my contribution calendar" src="assets/profile/activity-light.svg">
 </picture>
 
-<sub>Active days per week · Snapshot: 2027-01-01.</sub>
+<sub>Active days per week · Snapshot: 2027-01-02.</sub>
 
 ### My contributions, but make it a game · Bomberman
 
